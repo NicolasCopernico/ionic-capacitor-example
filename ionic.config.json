@@ -1,0 +1,7 @@
+{
+  "name": "Ionic-Capacitor-Example",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
